@@ -71,7 +71,7 @@ Bu çalışma, **Mobile Industrial Robots (MiR) / MiR250 Otonom Mobil Robot (AMR
 | --- | --- |
 | **Üretici / model** | Mobile Industrial Robots A/S · MiR250 |
 | **Makine türü** | Otonom mobil robot (AMR), fabrika içi malzeme taşıma |
-| **Ağırlık** | 97 kg |
+| **Ağırlık** | 94 kg |
 | **Emniyet donanımı** | 2 × SICK nanoScan3 lazer tarayıcı + SICK emniyet kontrolcüsü |
 | **Ortam** | Yalnızca kapalı alan, IP21 |
 | **Bilinmeyenler** | Robotun gerçek yazılım sürümü ve parola durumu; emniyet fonksiyonlarının üretici PL beyanı |

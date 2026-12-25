@@ -6,6 +6,7 @@
 | --- | --- | --- |
 | [CISA ICSA-21-280-02](https://www.cisa.gov/ics/advisories/icsa-21-280-02) | MiR100/200/250/500/1000 ve MiR Fleet açıkları, yazılım 2.10.2.1 öncesi | Resmî danışma notu; **MiR250 kapsamda**; bu çalışmada açılıp okundu |
 | [MiR250 Specifications (2023-06-28)](https://www.hartfiel.com/wp-content/uploads/2024/04/MiR250-Specs.pdf) | Boyut, yük, hız, batarya, sensörler, bağlantılar | Üretici belgesinin üçüncü taraf kopyası; güncel sürüm MiR destek portalında; bu çalışmada okundu |
+| [MiR250 güncel özellik sayfası](https://mobile-industrial-robots.com/products/robots/mir250/specifications) | Ağırlık (94 kg), boyut, yük, hız, sensörler, standartlar | Üretici kaynağı; 25.12.2026'da okundu. 2023 formunda ağırlık 97 kg yazar; depoda **güncel değer 94 kg** esas alınır |
 | [MiR250 ürün dokümanları](https://mobile-industrial-robots.com/product-documents/mir250-hw-20-sw-2-v1) | Üretici belge sayfası | Üretici kaynağı; **kullanım kılavuzundaki PL/kategori beyanı henüz okunmadı** |
 | [CVE-2020-10269](https://db.gcve.eu/vuln/CVE-2020-10269) | Robotun Wi-Fi erişim noktası, tahmin edilebilir ad, parola dokümanlarda | Gerçek CVE; MiR100/MiR200'de doğrulanmış, **MiR250 için etki doğrulanmadı** |
 | [CVE-2020-10270](https://vulnerability.circl.lu/vuln/CVE-2020-10270) | Kontrol paneli sabit adreste, varsayılan giriş bilgileri dokümanlarda | Gerçek CVE; **MiR250 için etki doğrulanmadı** |

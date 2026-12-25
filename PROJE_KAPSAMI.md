@@ -14,7 +14,7 @@ Bu depodaki bilgiler üç gruba ayrılır:
 
 | Sınıf | Anlamı | Örnek |
 | --- | --- | --- |
-| **Doğrulanmış** | Üretici veya CISA belgesinde yazılı | 97 kg, 250 kg yük, 2,0 m/s; 2 × SICK nanoScan3; CISA ICSA-21-280-02'deki CVE listesi |
+| **Doğrulanmış** | Üretici veya CISA belgesinde yazılı | 94 kg, 250 kg yük, 2,0 m/s; 2 × SICK nanoScan3; CISA ICSA-21-280-02'deki CVE listesi |
 | **Bilinmeyen** | Kaynaklarda bulunamadı veya okunmadı | Emniyet fonksiyonlarının üretici beyanı olan PL/kategori değeri; robotun gerçek yazılım sürümü |
 | **Akademik öneri** | Bu çalışmada üretilen tasarım ve değerlendirme | Zone/conduit bölümleri, R-01…R-05 risk puanları, jump server + VPN + MFA tasarımı |
 
